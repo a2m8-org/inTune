@@ -1,0 +1,14 @@
+{
+  "_comment": "Copy this to manifest.json and fill in your values.",
+  "tenant": "<your-tenant-id>",
+  "defaultGroup": "<aad-group-object-id>",
+  "scripts": {
+    "Example-Script.ps1": {
+      "intuneId": null,
+      "displayName": "Example-Script-Corp",
+      "description": "What this script does",
+      "groupId": null,
+      "enabled": false
+    }
+  }
+}

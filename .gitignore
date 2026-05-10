@@ -1,0 +1,14 @@
+# Exclude tenant-specific manifests with real IDs/secrets
+manifest.json
+
+# Keep the template
+!manifest.example.json
+
+# Exclude org-specific scripts (may contain credentials, tenant IDs)
+# Users populate these from their own repositories
+scripts-available/*
+scripts-enabled/*
+
+# Keep the placeholder READMEs that document the folder structure
+!scripts-available/README.md
+!scripts-enabled/README.md
