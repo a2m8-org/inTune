@@ -150,6 +150,8 @@ Commit this file. It's your fleet's source of truth. The `intuneId` values let `
 - `status --device <name>` — show all script results for a specific device
 - `logs <script.ps1> --device <name>` — print Intune `resultMessage` output inline
 
+> **Preview available:** [`Get-ScriptStatus-ByDevice.ps1`](https://github.com/a2m8-org/inTune) ships a standalone version of `status --device` today. Accepts a device name, resolves it to an Intune device ID, queries all manifest scripts for that device's run state, parses `[OK]`/`[!!]` bullets from `resultMessage`, and prints a "What We Learned" summary. One-liner feedback loop — no portal hunting. UAT-validated 2026-05-10 against a live Intune tenant.
+
 ### v0.4.0 — Safety
 - `diff <script.ps1>` — show diff between local file and what's currently in Intune before pushing
 - `--dry-run` flag on `push` / `enable` / `disable` — preview what would change, no writes
